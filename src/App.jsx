@@ -1,18 +1,27 @@
-// The starting screen of a new app. Replace it with the app's real home page.
+import { HashRouter, Link, NavLink, Route, Routes } from 'react-router-dom'
+import Home from './pages/Home.jsx'
+import Ideas from './pages/Ideas.jsx'
+import './App.css'
+
 export default function App() {
   return (
-    <main
-      style={{
-        minHeight: '100vh',
-        display: 'flex',
-        alignItems: 'center',
-        justifyContent: 'center',
-        fontFamily: 'system-ui, sans-serif',
-        color: '#6b7280',
-        background: '#ffffff',
-      }}
-    >
-      <p>Your app will appear here.</p>
-    </main>
+    <HashRouter>
+      <div className="app">
+        <header className="topbar">
+          <Link to="/" className="brand">
+            Idea Board
+          </Link>
+          <nav>
+            <NavLink to="/">Home</NavLink>
+            <NavLink to="/ideas">Ideas</NavLink>
+          </nav>
+        </header>
+
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/ideas" element={<Ideas />} />
+        </Routes>
+      </div>
+    </HashRouter>
   )
 }
