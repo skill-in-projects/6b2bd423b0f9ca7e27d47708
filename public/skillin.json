@@ -1,9 +1,8 @@
 {
   "name": "Idea Board",
-  "brief": "Idea Board helps you write down ideas, mark them as done and keep one clear list of what to work on next. Ticket Triage lets you paste customer messages, sorts each one by topic and urgency, and keeps them in a filterable list. Individuals planning side projects and small support teams use it.",
+  "brief": "Idea Board helps you write down ideas, mark them as done and keep one clear list of what to work on next. Individuals planning side projects use it.",
   "pages": [
     {"name": "Home", "path": "/"},
-    {"name": "Ideas", "path": "/#/ideas"},
-    {"name": "Ticket Triage", "path": "/#/tickets"}
+    {"name": "Ideas", "path": "/#/ideas"}
   ]
 }
