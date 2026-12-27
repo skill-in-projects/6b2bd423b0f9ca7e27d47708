@@ -1,8 +1,7 @@
 {
-  "name": "Idea Board",
-  "brief": "Idea Board helps you write down ideas, mark them as done and keep one clear list of what to work on next. Individuals planning side projects use it.",
+  "name": "Weather Risk Intelligence Agent",
+  "brief": "The Weather Risk Intelligence Agent shows which of 12 US hubs are most exposed to weather disruption. Logistics analysts ask questions in a chat and see each hub's risk. Admins also see usage, costs and quality checks.",
   "pages": [
-    {"name": "Home", "path": "/"},
-    {"name": "Ideas", "path": "/#/ideas"}
+    {"name": "Home", "path": "/"}
   ]
 }
